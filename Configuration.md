@@ -2,7 +2,8 @@
 The config.yml allows you to customize the [SkinCreator](https://github.com/HoldernIndustries/SkinCreator).
 
 
-### General Settings
-`animated_character_model: enabled`
+## Settings
+### default_language
+Defines the localization that will be loaded by default. You can edit the translation .ini files in the localization folder. Can be "en" (English) or "de" (German).
 
-### Language Settings
+`default_language: en`
