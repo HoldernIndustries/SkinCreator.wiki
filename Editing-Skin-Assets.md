@@ -23,6 +23,14 @@ Can be: `"steve" or "alex"`
 Example:
 `model-restriction="steve"`
 
+### permission-restriction
+PLACEHOLDER
+<br>
+Can be: `PLACEHOLDER`
+<br>
+Example:
+`permission-restriction="PLACEHOLDER"`
+
 ### colors (Optional)
 If this asset utilizes custom color tinting, you can link the colors that should be used by this specific asset here. Read [Color Mapping](#Color-Mapping) for more information.
 <br>
