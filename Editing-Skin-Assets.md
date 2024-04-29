@@ -31,7 +31,7 @@ Can be: `PLACEHOLDER`
 Example:
 `permission-restriction="PLACEHOLDER"`
 
-### colors (Optional)
+### colors
 If this asset utilizes custom color tinting, you can link the colors that should be used by this specific asset here. Read [Color Mapping](#Color-Mapping) for more information.
 <br>
 Can be: `comma separated list (no spaces)`
@@ -67,6 +67,9 @@ Example:
 `description_line_2_de="Du benötigst den Diamant-Rang."`
 
 # Color Mapping
+Individual skin assets can be tinted dynamically by the skin-creator. This is useful if you want to offer many different color variations for the same hairstyle or piece clothing.
+
+To achieve this, the assets .png must include pixels with the specific hex-codes below. The skin-creator will look for these colors and dynamically replace them with the colors, registered in the `skin-assets/colors.ini` and linked in the assets [colors](###colors).
 | Name  | HEX |
 | ------------- | ------------- |
 | value_1  | <img valign='middle' alt='' src='https://readme-swatches.vercel.app/b07fb7?style=round'/> `#b07fb7`  |
