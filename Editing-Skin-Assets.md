@@ -16,7 +16,7 @@ Example:
 `preview="skin_assets/hats/previews/example.png"`
 
 ### model-restriction
-Restricts the asset to only show up, when a specific model is selected. Can be "steve" or "alex".
+Restricts the asset to only show up, when a specific body-model is selected. Can be "steve" or "alex". Since the alex aka slim model has 3px wide arms, while the steve model has 4px wide arms, this is especially important for clothing assets, that affect the arms. It can also be used to implement different male & female hairstyles or clothing assets.
 <br>
 Can be: `"steve" or "alex"`
 <br>
