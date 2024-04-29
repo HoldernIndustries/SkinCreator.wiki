@@ -50,7 +50,7 @@ Example:
 `description_line_1_de="Ein sehr nützlicher Hut."`
 
 ### description_line_2_[languagecode]
-This optional string will appear as a second line of text in the tooltip box. In contrast to line_1, line_2 will be colored red. It can be used to explain the conditions for permission-restricted assets (See example).
+This optional string will appear as a second line of text in the tooltip box. In contrast to line_1, line_2 will be colored red. It can be used to explain the conditions for permission-restricted assets (See example). Should be left empty ("") if the asset has no permission-restriction.
 <br>
 Can be: `String (max 40 characters)`
 <br>
