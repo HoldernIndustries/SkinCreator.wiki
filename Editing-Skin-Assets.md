@@ -1,3 +1,55 @@
+# Asset Settings
+### texture
+Defines the path of the assets .png file.
+<br>
+Can be: `file-path ending with .png`
+<br>
+Example:
+`texture="skin_assets/hats/files/example.png"`
+
+### preview
+Defines the path of the assets preview file. The preview image will appear in the asset selection menu of the skin-editor. It should have a width of 120px.
+<br>
+Can be: `file-path ending with .png`
+<br>
+Example:
+`preview="skin_assets/hats/previews/example.png"`
+
+### model-restriction
+Restricts the asset to only show up, when a specific model is selected. Can be "steve" or "alex".
+<br>
+Can be: `"steve" or "alex"`
+<br>
+Example:
+`model-restriction="steve"`
+
+### displayname_[languagecode]
+The name that will appear in the tooltip box, when this asset is selected. This setting should exist for every language you want to include.
+<br>
+Can be: `String (max 40 characters)`
+<br>
+Example:
+`displayname_en="Cool Hat"`<br>
+`displayname_de="Schicker Hut"`
+
+### description_line_1_[languagecode]
+This is a short description aka "lore" that will appear in the tooltip box, when this asset is selected in the editor. It is usually used to give your assets a bit of flavor.
+<br>
+Can be: `String (max 40 characters)`
+<br>
+Example:
+`description_line_1_en="A very useful hat."`<br>
+`description_line_1_de="Ein sehr nützlicher Hut."`
+
+### description_line_2_[languagecode]
+This optional string will appear as a second line of text in the tooltip box. In contrast to line_1, line_2 will be colored red. It can be used to explain the conditions for permission-restricted assets (See example).
+<br>
+Can be: `String (max 40 characters)`
+<br>
+Example:
+`description_line_2_en="You need the servers Diamond-Rank."`<br>
+`description_line_2_de="Du benötigst den Diamant-Rang."`
+
 # Color Mapping
 | Name  | HEX |
 | ------------- | ------------- |
