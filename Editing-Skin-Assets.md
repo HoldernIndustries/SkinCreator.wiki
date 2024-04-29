@@ -23,6 +23,14 @@ Can be: `"steve" or "alex"`
 Example:
 `model-restriction="steve"`
 
+### colors (Optional)
+If this asset utilizes custom color tinting, you can link the colors that should be used by this specific asset here. Read [Color Mapping](#Color-Mapping) for more information.
+<br>
+Can be: `comma separated list (no spaces)`
+<br>
+Example:
+`colors="red-fabric,blue-fabric"`
+
 ### displayname_[languagecode]
 The name that will appear in the tooltip box, when this asset is selected. This setting should exist for every language you want to include.
 <br>
