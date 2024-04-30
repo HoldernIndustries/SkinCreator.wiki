@@ -67,7 +67,7 @@ Example:
 `description_line_2_de="Du benötigst den Diamant-Rang."`
 
 # Color Mapping
-Individual skin assets can be tinted dynamically by the skin-creator. This is useful if you want to offer many different color variations for the same hairstyle or piece clothing.
+Individual skin assets can be tinted dynamically by the skin-creator. This is useful if you want to offer many different color variations for the same hairstyle or piece of clothing.
 
 To achieve this, the assets .png must include pixels with the specific hex-codes below. The skin-creator will look for these colors and dynamically replace them with the colors, registered in the `skin-assets/colors.ini` and linked in the assets [colors](###colors).
 | Name  | HEX |
