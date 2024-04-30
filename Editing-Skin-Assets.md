@@ -83,6 +83,11 @@ To achieve this, the assets .png must include pixels with the specific hex-codes
 | value_8  | <img valign='middle' alt='' src='https://readme-swatches.vercel.app/422d4a?style=round'/> `#422d4a`  |
 | value_9  | <img valign='middle' alt='' src='https://readme-swatches.vercel.app/312138?style=round'/> `#312138`  |
 | value_10  | <img valign='middle' alt='' src='https://readme-swatches.vercel.app/231729?style=round'/> `#231729`  |
+| special_color_1 value_1  | <img valign='middle' alt='' src='https://readme-swatches.vercel.app/f0ba3e?style=round'/> `#f0ba3e`  |
+| special_color_1 value_2 | <img valign='middle' alt='' src='https://readme-swatches.vercel.app/e3b13b?style=round'/> `#e3b13b`  |
+| special_color_1 value_3 | <img valign='middle' alt='' src='https://readme-swatches.vercel.app/d6a738?style=round'/> `#d6a738`  |
+| special_color_1 value_4 | <img valign='middle' alt='' src='https://readme-swatches.vercel.app/c99d34?style=round'/> `#c99d34`  |
+| special_color_1 value_5 | <img valign='middle' alt='' src='https://readme-swatches.vercel.app/bd9331?style=round'/> `#bd9331`  |
 
 ## Creating a color
 The `skin-assets/colors.ini` holds all available colors. To register a new color, insert the hex codes you want to replace the default values with. To show up in the skin-creator, the color then has to be linked in the  [settings](###colors) of the asset/s that should use it.
@@ -100,7 +105,4 @@ value_6="#c2ae9d"
 
 ## Eyes
 
-value_1 -> Color of the left iris. <br>
-value_2 -> Color of the right iris. <br>
-value_3 -> Color of the left eye-white. <br>
-value_4 -> Color of the right eye-white. <br>
+special_color_1 value_1 to special_color_1 value_2 will be replaced with the current hair colors base values 1-5
