@@ -105,4 +105,4 @@ value_6="#c2ae9d"
 
 ## Eyes
 
-special_color_1 value_1 to special_color_1 value_2 will be replaced with the current hair colors base values 1-5
+special_color_1 value_1 to special_color_1 value_5 will be replaced with the current hair colors base values 1-5
