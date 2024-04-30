@@ -88,6 +88,7 @@ To achieve this, the assets .png must include pixels with the specific hex-codes
 | special_color_1 value_3 | <img valign='middle' alt='' src='https://readme-swatches.vercel.app/d6a738?style=round'/> `#d6a738`  |
 | special_color_1 value_4 | <img valign='middle' alt='' src='https://readme-swatches.vercel.app/c99d34?style=round'/> `#c99d34`  |
 | special_color_1 value_5 | <img valign='middle' alt='' src='https://readme-swatches.vercel.app/bd9331?style=round'/> `#bd9331`  |
+| filter_color | <img valign='middle' alt='' src='https://readme-swatches.vercel.app/6495ed?style=round'/> `#6495ed`  |
 
 ## Creating a color
 The `skin-assets/colors.ini` holds all available colors. To register a new color, insert the hex codes you want to replace the default values with. To show up in the skin-creator, the color then has to be linked in the  [settings](###colors) of the asset/s that should use it.
