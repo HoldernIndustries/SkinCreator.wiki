@@ -70,6 +70,7 @@ Example:
 Individual skin assets can be tinted dynamically by the skin-creator. This is useful if you want to offer many different color variations for the same hairstyle or piece of clothing.
 
 To achieve this, the assets .png must include pixels with the specific hex-codes below. The skin-creator will look for these colors and dynamically replace them with the colors, registered in the `skin-assets/colors.ini` and linked in the assets [colors](###colors).
+
 | Name  | HEX |
 | ------------- | ------------- |
 | value_1  | <img valign='middle' alt='' src='https://readme-swatches.vercel.app/b07fb7?style=round'/> `#b07fb7`  |
@@ -82,6 +83,20 @@ To achieve this, the assets .png must include pixels with the specific hex-codes
 | value_8  | <img valign='middle' alt='' src='https://readme-swatches.vercel.app/422d4a?style=round'/> `#422d4a`  |
 | value_9  | <img valign='middle' alt='' src='https://readme-swatches.vercel.app/312138?style=round'/> `#312138`  |
 | value_10  | <img valign='middle' alt='' src='https://readme-swatches.vercel.app/231729?style=round'/> `#231729`  |
+
+## Creating a color
+The `skin-assets/colors.ini` holds all available colors. To register a new color, insert the hex codes you want to replace the default values with. To show up in the skin-creator, the color then has to be linked in the  [settings](###colors) of the asset/s that should use it.
+
+Example:
+```
+[skin_teint_1]
+value_1="#d1c7ba"
+value_2="#cfc2b4"
+value_3="#ccbfaf"
+value_4="#c9b8a9"
+value_5="#c7b4a5"
+value_6="#c2ae9d"
+```
 
 ## Eyes
 
