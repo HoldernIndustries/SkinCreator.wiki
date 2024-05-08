@@ -1,15 +1,15 @@
 # Overview
-[Home](https://github.com/HoldernIndustries/SkinCreator/wiki)
+[**Home**](https://github.com/HoldernIndustries/SkinCreator/wiki)
 
-[Configuration](https://github.com/HoldernIndustries/SkinCreator/wiki/Configuration)
+[**Configuration**](https://github.com/HoldernIndustries/SkinCreator/wiki/Configuration)
 
-[Localization](https://github.com/HoldernIndustries/SkinCreator/wiki/Localization)
+[**Localization**](https://github.com/HoldernIndustries/SkinCreator/wiki/Localization)
 
-[Commands](https://github.com/HoldernIndustries/SkinCreator/wiki/Commands)
+[**Commands**](https://github.com/HoldernIndustries/SkinCreator/wiki/Commands)
 
-[Permissions](https://github.com/HoldernIndustries/SkinCreator/wiki/Permissions)
+[**Permissions**](https://github.com/HoldernIndustries/SkinCreator/wiki/Permissions)
 
 # Customize Assets
-[Edit Skin Assets](https://github.com/HoldernIndustries/SkinCreator/wiki/Edit-Skin-Assets)
+[**Edit Skin Assets**](https://github.com/HoldernIndustries/SkinCreator/wiki/Edit-Skin-Assets)
 
-[Color Mapping](https://github.com/HoldernIndustries/SkinCreator/wiki/Color-Mapping)
+[**Color Mapping**](https://github.com/HoldernIndustries/SkinCreator/wiki/Color-Mapping)
