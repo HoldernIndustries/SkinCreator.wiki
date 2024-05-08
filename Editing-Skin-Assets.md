@@ -64,7 +64,7 @@ This is a short description aka "lore" that will appear in the tooltip box, when
 <br><br>
 
 ## description_line_2_[languagecode]
-This optional string will appear as a second line of text in the tooltip box. In contrast to line_1, this line will be colored red. It can be used to explain the conditions for permission-restricted assets (See example above). Should be left empty ("") if the asset has no permission restriction.
+This text will appear as a second line in the tooltip box. In contrast to line_1, this line will be colored red. It can be used to explain the conditions for permission-restricted assets to your users (see example above). It should be left empty ("") if the asset has no permission restriction.
 <br><br>
 **Can be:** `String (max 40 characters)`
 <br>
