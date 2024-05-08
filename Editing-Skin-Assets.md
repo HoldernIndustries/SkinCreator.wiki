@@ -37,10 +37,10 @@ cool_hat: # ID
 ## ID
 The first key of the asset will be used as its ID. There must be an image-file (.png) with the exact same filename inside of this layer folders /files folder. If you want to make an empty asset like no_hat in the example above, there must still be an fully transparent .png with the name no_hat.png.
 <br><br>
-**Can be:** `lower-case string with no spaces or special characters`
+**Can be:** `lower-case id with no spaces or special characters`
 <br>
 **Example:**
-`"cool_hat"` will point to the image `hat/files/cool_hat.png`
+`cool_hat` will point to the image `hat/files/cool_hat.png`
 <br><br>
 
 ## displayname_[languagecode]
