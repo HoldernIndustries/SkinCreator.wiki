@@ -1,6 +1,7 @@
 # Overview
 [**Home**](https://github.com/HoldernIndustries/SkinCreator/wiki)
 
+# Customize the Editor
 [**Configuration**](https://github.com/HoldernIndustries/SkinCreator/wiki/Configuration)
 
 [**Localization**](https://github.com/HoldernIndustries/SkinCreator/wiki/Localization)
@@ -9,7 +10,7 @@
 
 [**Permissions**](https://github.com/HoldernIndustries/SkinCreator/wiki/Permissions)
 
-# Customize Assets
+# Customize Skin-Assets
 [**Edit Skin Assets**](https://github.com/HoldernIndustries/SkinCreator/wiki/Edit-Skin-Assets)
 
 [**Color Mapping**](https://github.com/HoldernIndustries/SkinCreator/wiki/Color-Mapping)
