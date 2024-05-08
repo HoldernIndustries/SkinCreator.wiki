@@ -75,25 +75,25 @@ This text will appear as a second line in the tooltip box. In contrast to line_1
 
 ## model-restriction (Optional)
 Restricts the asset to only show up, when a specific body-model is selected. Can be "steve" or "alex". Since the alex aka slim model has 3px wide arms, while the steve model has 4px wide arms, this is especially important for clothing assets, that affect the arms. It can also be used to implement different male & female hairstyles or clothing assets.
+<br><br>
+**Can be:** `"steve" or "alex"`
 <br>
-Can be: `"steve" or "alex"`
-<br>
-Example:
+**Example:**
 `model-restriction: "steve"`
 <br><br>
 
 ## permission (Optional)
 Users can only use this asset, if they have the correct permission.
+<br><br>
+**Can be:** `"myperm" or with a sub-permission: "myrank.myperm"`
 <br>
-Can be: `"myperm" or with a sub-permission: "myrank.myperm"`
-<br>
-Example:
+**Example:**
 `permission: "myperm"`
 <br><br>
 
 ## colors (Optional)
 If this asset utilizes custom color tinting, you can register the colors for this asset here. The colors must always be numbered and start from 0. Read [Color Mapping](#Color-Mapping) for more information.
-<br>
+<br><br>
 **Can be:** `List of colors with lists for each colors value.`
 <br>
 **Example:**
