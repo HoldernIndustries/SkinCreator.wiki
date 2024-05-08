@@ -40,7 +40,7 @@ The first key of the asset will be used as its ID. There must be an image-file (
 **Can be:** `lower-case id with no spaces or special characters`
 <br>
 **Example:**
-`cool_hat` will point to the image `hat/files/cool_hat.png`
+`cool_hat:` will point to the image `hat/files/cool_hat.png`
 <br><br>
 
 ## displayname_[languagecode]
