@@ -13,6 +13,8 @@
 [**Localization**](https://github.com/HoldernIndustries/SkinCreator/wiki/Localization)
 
 # Customize Skin-Assets
+[**Asset Packs**](https://github.com/HoldernIndustries/SkinCreator/wiki/Skin-Asset-Packs)
+
 [**Edit Skin Assets**](https://github.com/HoldernIndustries/SkinCreator/wiki/Edit-Skin-Assets)
 
 [**Color Mapping**](https://github.com/HoldernIndustries/SkinCreator/wiki/Color-Mapping)
