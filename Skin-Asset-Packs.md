@@ -7,12 +7,18 @@ Placeholder
 The Medieval Pack adds many historical outfits and hairstyles to your asset repertoire!
 
 ### Hats
-- Chaperon
-- Hood
-- Fur Hat
-- Straw Hat
-- Felt Hat
-- Bonnet
-- Barbette (3 Variations)
+| All | Steve  | Alex |
+| ------------- | ------------- | ------------- |
+| Hood | Chaperon | Bonnet  |
+| Straw Hat | - | Barbette (3x) |
+| Fur Hat | - | - |
+| Felt Hat | - | - |
+
+### Tops
+| Steve  | Alex |
+| ------------- | ------------- |
+| Peasants Shirt  | Peasants Apron  |
+| Wool Tunic  | Surcoat  |
+| Fine Tunic  | Fine Dress  |
 
 Placeholder WIP
