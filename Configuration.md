@@ -7,7 +7,7 @@ The config.yml looks like:
 # Supported languages by default: en, de
 # To add another language, create a file called 'messages_<your new language code>.yml' in the plugin folder and
 # update the 'Language' setting to your new language code. Example: messages_es.yml
-Language: 'de'
+Language: 'en'
 
 # Server ID from dashboard.skin-creator.com
 Server_Id: 'YOUR_SERVER_ID_HERE'
