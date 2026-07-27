@@ -6,7 +6,7 @@ The SkinCreator enables players to configure a skin via a webinterface and apply
 
 # Configuration
 
-You need a [MineSkin](https://mineskin.org/) API token and insert it in the [config](https://github.com/HoldernIndustries/SkinCreator/wiki/Configuration) to use the plugin.
+You need a Server ID and Licence ID from the [Skin-Creator.com Dashboard](https://dashboard.skin-creator.com) and need to insert it in the [config](https://github.com/HoldernIndustries/SkinCreator/wiki/Configuration) to use the plugin.
 
 # Support
 
