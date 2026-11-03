@@ -13,6 +13,9 @@ Changes to the Minecraft plugin are listed in the [Plugin Changelog](Changelog-P
 
 ---
 
+## 2026-11-03
+- **Website**: Links to the documentation and this changelog in the FAQ and the footer.
+
 ## 2026-11-02
 - **Editor** (2.2.0 to 2.2.2): Uploading your own skin file in the browser no longer hangs after selecting the file.
 - **Editor**: Asks before leaving a skin with unsaved changes.
