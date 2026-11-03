@@ -7,7 +7,8 @@ We recommend always running the newest version. Changes to the Dashboard, the sk
 
 | Version | Released | Minecraft / Java | SkinsRestorer | Download |
 |---|---|---|---|---|
-| **1.5.1** | 2026-11-02 | 1.12.2+, Java 8+ | optional | [skincreator-1.5.1.jar](https://cdn.skin-creator.com/plugin/versions/skincreator-1.5.1.jar) |
+| **1.5.2** | 2026-11-03 | 1.12.2+, Java 8+ | optional | [skincreator-1.5.2.jar](https://cdn.skin-creator.com/plugin/versions/skincreator-1.5.2.jar) |
+| 1.5.1 | 2026-11-02 | 1.12.2+, Java 8+ | optional | [skincreator-1.5.1.jar](https://cdn.skin-creator.com/plugin/versions/skincreator-1.5.1.jar) |
 | 1.5.0 | 2026-11-02 | 1.12.2+, Java 8+ | optional | [skincreator-1.5.0.jar](https://cdn.skin-creator.com/plugin/versions/skincreator-1.5.0.jar) |
 | 1.4.0 | 2026-11-02 | 1.12.2+, Java 8+ | required | [skincreator-1.4.0.jar](https://cdn.skin-creator.com/plugin/versions/skincreator-1.4.0.jar) |
 | 1.3.3 | 2026-11-02 | Java 11+ | required | [skincreator-1.3.3.jar](https://cdn.skin-creator.com/plugin/versions/skincreator-1.3.3.jar) |
@@ -24,6 +25,13 @@ We recommend always running the newest version. Changes to the Dashboard, the sk
 > Since version 1.1.0 every server authenticates with its own **Server Secret** from the Dashboard. Versions 1.0.0 and 1.0.1 don't send it and can no longer connect to the SkinCreator service. Please update to the newest version.
 
 ---
+
+## 1.5.2 (2026-11-03)
+[Download](https://cdn.skin-creator.com/plugin/versions/skincreator-1.5.2.jar)
+
+- **Quieter log during short outages:** When the connection to the SkinCreator service drops for a moment (for example during an update of the service), the plugin reconnects on its own and only logs this as info. A warning appears only if there has been no connection for 2 minutes, then at most every 10 minutes. Once the connection is back, the log shows how long it was gone.
+- **Update notice works again:** The plugin tells you in the server log when a new version is available.
+- Gender-neutral wording in the messages shown when changing another player's skin (applies to new installations; existing message files are not changed).
 
 ## 1.5.1 (2026-11-02)
 [Download](https://cdn.skin-creator.com/plugin/versions/skincreator-1.5.1.jar)
