@@ -15,6 +15,8 @@ Changes to the Minecraft plugin are listed in the [Plugin Changelog](Changelog-P
 
 ## 2026-11-03
 - **Website**: Links to the documentation and this changelog in the FAQ and the footer.
+- **Website**: The website loads faster and is also available as a German start page at [skin-creator.com/de](https://skin-creator.com/de/).
+- **Website**: New FAQ entries: why selling skins as a VIP perk complies with Mojang's usage guidelines, what happens when the SkinCreator service is unavailable, and which other plugins SkinCreator works with.
 
 ## 2026-11-02
 - **Editor** (2.2.0 to 2.2.2): Uploading your own skin file in the browser no longer hangs after selecting the file.
