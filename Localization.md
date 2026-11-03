@@ -1,10 +1,20 @@
-You can edit the language of your Skin-Creator and even implement several new languages if your player-base speaks different languages.
+# Localization
 
+## Plugin messages
 
-# Edit an existing language
-You can change the texts inside of the messages_en.yml to edit the text-output, that will be displayed by the plugin and the web-editor. Keep in mind that every individual skin-asset has a name and description, that you might want to change as well. More information: [Edit Skin Assets](https://github.com/HoldernIndustries/SkinCreator/wiki/Edit-Skin-Assets)
+The plugin messages are in `plugins/SkinCreator/locale/`. Included are `messages_en.yml` (English) and `messages_de.yml` (German). The language is set with `Language` in the [config.yml](Configuration).
 
-# Implement several languages
-The default language can be changed in the [Configuration](https://github.com/HoldernIndustries/SkinCreator/wiki/Configuration).
+**Change texts:** Edit the file of your language and restart the server. Your changes are kept when you update the plugin, and new messages are added automatically. If a message is missing in your file, the English text is used.
 
-Placeholder
+**Add a language:**
+1. Copy `messages_en.yml` to `messages_<code>.yml`, e.g. `messages_es.yml`.
+2. Translate the texts.
+3. Set `Language: 'es'` in the `config.yml` and restart the server.
+
+Color codes with `&` work, e.g. `&6` for gold. `%prefix%` inserts the `Prefix` message. With PlaceholderAPI installed, its placeholders work too.
+
+The permission names are also set in the language file (`Permission_Command_...`), see [Permissions](Permissions).
+
+## Skin editor
+
+The skin editor is available in English and German. It uses the language of the player's Minecraft client. For all other languages it uses the server's *Default app language*, which you set in the Dashboard ([Server Settings](Server-Settings)).

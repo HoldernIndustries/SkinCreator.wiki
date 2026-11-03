@@ -1,0 +1,78 @@
+# Platform Changelog
+
+Changes to everything that runs on our side and is updated automatically: you don't have to install anything.
+
+| Tag | Component |
+|---|---|
+| **Editor** | The skin editor your players open with `/skincreator edit` ([app.skin-creator.com](https://app.skin-creator.com)) |
+| **Dashboard** | The admin dashboard ([dashboard.skin-creator.com](https://dashboard.skin-creator.com)) |
+| **Service** | The SkinCreator service the plugin, editor and dashboard connect to |
+| **Website** | [skin-creator.com](https://skin-creator.com), plans and checkout |
+
+Changes to the Minecraft plugin are listed in the [Plugin Changelog](Changelog-Plugin).
+
+---
+
+## 2026-11-02
+- **Editor** (2.2.0 to 2.2.2): Uploading your own skin file in the browser no longer hangs after selecting the file.
+- **Editor**: Asks before leaving a skin with unsaved changes.
+- **Editor**: Tooltips on the editor tabs; the tab with the saved skins has a new list icon.
+- **Editor**: The skin-creator.com badge in the bottom left corner is visible again; corrected German name of the light skin tones.
+- **Service**: Switching skins in the wardrobe no longer fails in rare cases.
+- **Website**: SkinsRestorer is no longer listed as a requirement (see plugin 1.5.0).
+
+## 2026-10-30
+- **Editor** (2.1.3): Skins with a missing texture show a fallback texture instead of failing to load.
+- **Editor**: When saving, the editor checks that the name is not empty and not already used by another of your skins.
+- **Editor**: Clearer error messages, also on mobile devices.
+
+## 2026-10-27
+- **Dashboard**: Step-by-step guide for creating your own MineSkin API key.
+- **Service**: A MineSkin API key is checked when you save it, so an invalid key is noticed right away.
+- **Dashboard**: Customers (tenants) can be renamed.
+- **Website**: FAQ about proxy networks and the skin limit per player.
+
+## 2026-10-26
+- **Editor** (2.1.0 to 2.1.2): Respects the server setting for static skins: if your server doesn't allow uploading own skin files, the upload is hidden.
+- **Editor**: Language preview, new calendar textures, and you return to the skin list after updating a skin.
+- **Service**: Skin names are checked (not empty, at most 255 characters).
+- **Website**: The setup steps mention the Server Secret.
+
+## 2026-10-19
+- **Service**: The company name from the checkout is used as the customer name, and e-mails are sent in the buyer's language.
+- **Dashboard**: The customer name is pre-filled with the company name from the purchase.
+- **Service**: Customer names may contain spaces and common special characters.
+
+## 2026-10-09
+- **Dashboard**: Plugin setup guide with the ready-to-copy `config.yml` values, live connection status and a setup checklist.
+- **Service**: E-mail to owners and admins when a plan limit (players, skins, servers, IPs) is nearly reached, and 3 days before a trial ends.
+- **Service**: More reliable skin signing with MineSkin (retries, identical skins are reused). Skins are no longer listed in the public MineSkin gallery.
+- **Website**: Link previews for social media.
+
+## 2026-10-08
+- **Website**: Demo server `mc.skin-creator.com`: try SkinCreator without your own server.
+- **Service**: Skins from the old standalone plugin can be imported on request.
+
+## 2026-10-07
+- **Service / Dashboard**: Player data retention: data of players who haven't been active for a set time (90 to 365 days, default 365) is deleted automatically. You set the period in the customer settings.
+- **Service**: E-mails are sent in the language of your dashboard (German or English).
+
+## 2026-10-06
+- **Dashboard**: Custom skin packs: upload your own skin parts, set colors and permissions per part.
+- **Dashboard**: Per server: a website link that the editor shows as a home button.
+- **Service**: The editor shows which skin the player is currently wearing.
+
+## 2026-10-05
+- **Dashboard**: E-mail verification for new accounts, team roles (owner, admin, member), Server Secret per server.
+- **Service**: Plan limits are checked reliably; expired licences and disabled servers are blocked.
+- **Service**: Payments, refunds and cancellations from the checkout are processed automatically.
+- **Website**: Revised legal texts, cancellation page ("Cancel contract"), cookie consent and contact form.
+
+## 2026-07-29
+- **Service**: Players can upload their own skin files (static skins).
+
+## 2026-07-27
+- **Launch of skin-creator.com:** Dashboard, skin editor 2.0 and the SkinCreator service go live together with [plugin 1.0.0](Changelog-Plugin#100-2026-07-27).
+
+## 2026-07-15
+- **Website**: skin-creator.com goes online.

@@ -1,18 +1,35 @@
 # Overview
-[**Home**](https://github.com/HoldernIndustries/SkinCreator/wiki)
+[**Home**](Home)
 
-[**Quick Start (coming soon)**](https://github.com/HoldernIndustries/SkinCreator/wiki)
+[**Getting Started**](Getting-Started)
 
-[**Commands**](https://github.com/HoldernIndustries/SkinCreator/wiki/Commands)
+[**Commands**](Commands)
 
-[**Permissions**](https://github.com/HoldernIndustries/SkinCreator/wiki/Permissions)
+[**Permissions**](Permissions)
 
-# Customize the Editor
-[**Configuration**](https://github.com/HoldernIndustries/SkinCreator/wiki/Configuration)
+# Plugin
+[**Configuration**](Configuration)
 
-[**Localization**](https://github.com/HoldernIndustries/SkinCreator/wiki/Localization)
+[**Localization**](Localization)
 
-# Customize Skin-Assets
-[**Edit Skin Assets**](https://github.com/HoldernIndustries/SkinCreator/wiki/Edit-Skin-Assets)
+[**Troubleshooting**](Troubleshooting)
 
-[**Color Mapping**](https://github.com/HoldernIndustries/SkinCreator/wiki/Color-Mapping)
+# Dashboard
+[**Server Settings**](Server-Settings)
+
+[**Custom Skin Packs**](Custom-Skin-Packs)
+
+[**Color Mapping**](Color-Mapping)
+
+[**Default Skin**](Default-Skin)
+
+[**Team and Account**](Team-and-Account)
+
+[**Plans and Limits**](Plans-and-Limits)
+
+# Changelog
+[**Overview**](Changelog)
+
+[**Plugin**](Changelog-Plugin)
+
+[**Platform**](Changelog-Platform)
