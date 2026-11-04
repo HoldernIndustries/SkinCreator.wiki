@@ -14,6 +14,7 @@ Changes to the Minecraft plugin are listed in the [Plugin Changelog](Changelog-P
 ---
 
 ## 2026-11-04
+- **Website**: The start page now shows the SkinCreator trailer video.
 - **Dashboard**: New "Activities" page: admins and owners see an audit log of all changes in their account — servers, licences, payments, members, packs and settings — with who did what and when, filterable by type.
 - **Service**: All account changes are now recorded in an audit trail, including changes made by the system (for example payment processing).
 
