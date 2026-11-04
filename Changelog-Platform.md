@@ -14,6 +14,7 @@ Changes to the Minecraft plugin are listed in the [Plugin Changelog](Changelog-P
 ---
 
 ## 2026-11-04
+- **Service**: Free trial purchases are now processed reliably: right after checkout you receive your account email and the trial licence is set up. If you tried the trial earlier and received nothing, simply start it again or contact [info@skin-creator.com](mailto:info@skin-creator.com).
 - **Website**: Download links to the plugin's [SpigotMC](https://www.spigotmc.org/resources/skincreator-custom-skins-from-a-web-editor-1-12-2-26-3.140227/) and [CurseForge](https://www.curseforge.com/minecraft/bukkit-plugins/skincreator) pages in the features section and the footer.
 - **Website**: The start page now shows the SkinCreator trailer video.
 - **Dashboard**: New "Activities" page: admins and owners see an audit log of all changes in their account — servers, licences, payments, members, packs and settings — with who did what and when, filterable by type.
