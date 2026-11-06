@@ -14,6 +14,7 @@ Changes to the Minecraft plugin are listed in the [Plugin Changelog](Changelog-P
 ---
 
 ## 2026-11-06
+- **Website**: Purpur is listed as a supported server software, and Minecraft 1.12 and 1.12.1 as supported versions (tested on real servers).
 - **Website**: The legal notice (Impressum) now states the VAT identification number.
 - **Website**: After a purchase you land on a thank-you page that explains the next steps: check your inbox for the account email, sign in to the Dashboard and set up the plugin.
 - **Website**: New FAQ entry: why players with a client-side skin mod (for example SkinShuffle) keep seeing their mod's skin while everyone else sees the SkinCreator skin.
