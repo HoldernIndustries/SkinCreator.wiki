@@ -27,6 +27,14 @@ We recommend always running the newest version. Changes to the Dashboard, the sk
 
 ---
 
+## 1.5.3 (2026-11-06)
+[Download](https://cdn.skin-creator.com/plugin/versions/skincreator-1.5.3.jar)
+
+- `/sc` as a short alias for `/skincreator`.
+
+> [!WARNING]
+> In 1.5.3 the `/sc` alias does not run any command yet. This is fixed in the next version; until then, please use `/skincreator`.
+
 ## 1.5.2 (2026-11-03)
 [Download](https://cdn.skin-creator.com/plugin/versions/skincreator-1.5.2.jar)
 

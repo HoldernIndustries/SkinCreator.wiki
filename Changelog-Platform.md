@@ -15,6 +15,13 @@ Changes to the Minecraft plugin are listed in the [Plugin Changelog](Changelog-P
 
 ## 2026-11-06
 - **Website**: The legal notice (Impressum) now states the VAT identification number.
+- **Website**: After a purchase you land on a thank-you page that explains the next steps: check your inbox for the account email, sign in to the Dashboard and set up the plugin.
+- **Website**: New FAQ entry: why players with a client-side skin mod (for example SkinShuffle) keep seeing their mod's skin while everyone else sees the SkinCreator skin.
+- **Website**: Cleaner plan cards and example cases without emojis; the input fields of the VIP calculator are aligned on wide screens.
+- **Dashboard**: Required fields are marked in all forms. Instead of a disabled button, saving shows which fields are missing and jumps to the first one.
+- **Dashboard**: The plugin configuration from the setup can also be downloaded as a file, with a note to leave `Backend_Url` and `Frontend_Url` empty unless you host SkinCreator yourself.
+- **Dashboard**: "Custom packs" offers a template to download, with example parts in the right format and a short guide.
+- **Dashboard**: The licence pages explain that licences are purchased on skin-creator.com and only assigned to servers in the Dashboard.
 
 ## 2026-11-04
 - **Service**: Free trial purchases are now processed reliably: right after checkout you receive your account email and the trial licence is set up. If you tried the trial earlier and received nothing, simply start it again or contact [info@skin-creator.com](mailto:info@skin-creator.com).
