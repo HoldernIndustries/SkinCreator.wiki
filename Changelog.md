@@ -7,6 +7,6 @@ The changes are split into two changelogs:
 | [**Plugin**](Changelog-Plugin) | The Minecraft plugin, by version, with downloads of all versions | You install new versions yourself |
 | [**Platform**](Changelog-Platform) | Skin editor, Dashboard, SkinCreator service and website, by date | Automatic, nothing to do for you |
 
-**Newest plugin version: 1.5.3** (2026-11-06): [Download](https://cdn.skin-creator.com/plugin/skincreator.jar)
+**Newest plugin version: 1.5.4** (2026-11-06): [Download](https://cdn.skin-creator.com/plugin/skincreator.jar)
 
 Questions about a change? [Create an issue](https://github.com/HoldernIndustries/SkinCreator/issues) or ask on [Discord](https://discord.gg/bU5kxUk7YJ).

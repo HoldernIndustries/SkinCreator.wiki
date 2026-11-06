@@ -7,7 +7,8 @@ We recommend always running the newest version. Changes to the Dashboard, the sk
 
 | Version | Released | Minecraft / Java | SkinsRestorer | Download |
 |---|---|---|---|---|
-| **1.5.3** | 2026-11-06 | 1.12.2+, Java 8+ | optional | [skincreator-1.5.3.jar](https://cdn.skin-creator.com/plugin/versions/skincreator-1.5.3.jar) |
+| **1.5.4** | 2026-11-06 | 1.12.2+, Java 8+ | optional | [skincreator-1.5.4.jar](https://cdn.skin-creator.com/plugin/versions/skincreator-1.5.4.jar) |
+| 1.5.3 | 2026-11-06 | 1.12.2+, Java 8+ | optional | [skincreator-1.5.3.jar](https://cdn.skin-creator.com/plugin/versions/skincreator-1.5.3.jar) |
 | 1.5.2 | 2026-11-03 | 1.12.2+, Java 8+ | optional | [skincreator-1.5.2.jar](https://cdn.skin-creator.com/plugin/versions/skincreator-1.5.2.jar) |
 | 1.5.1 | 2026-11-02 | 1.12.2+, Java 8+ | optional | [skincreator-1.5.1.jar](https://cdn.skin-creator.com/plugin/versions/skincreator-1.5.1.jar) |
 | 1.5.0 | 2026-11-02 | 1.12.2+, Java 8+ | optional | [skincreator-1.5.0.jar](https://cdn.skin-creator.com/plugin/versions/skincreator-1.5.0.jar) |
@@ -27,13 +28,20 @@ We recommend always running the newest version. Changes to the Dashboard, the sk
 
 ---
 
+## 1.5.4 (2026-11-06)
+[Download](https://cdn.skin-creator.com/plugin/versions/skincreator-1.5.4.jar)
+
+- **`/sc` works:** `/sc`, `/sc edit`, `/sc choose` and the other subcommands now work exactly like `/skincreator`.
+- **Prepared: setup with one command.** `/sc applyconfig <code>` (in the console: `sc applyconfig <code>`) will connect a server with a one-time setup code from the Dashboard: no copying of IDs and secret, no restart. You can use it as soon as the Dashboard offers setup codes; until then, set up the server as before.
+- New permission `skin.command.applyconfig` (default: operators).
+
 ## 1.5.3 (2026-11-06)
 [Download](https://cdn.skin-creator.com/plugin/versions/skincreator-1.5.3.jar)
 
 - `/sc` as a short alias for `/skincreator`.
 
 > [!WARNING]
-> In 1.5.3 the `/sc` alias does not run any command yet. This is fixed in the next version; until then, please use `/skincreator`.
+> In 1.5.3 the `/sc` alias does not run any command. Fixed in 1.5.4.
 
 ## 1.5.2 (2026-11-03)
 [Download](https://cdn.skin-creator.com/plugin/versions/skincreator-1.5.2.jar)
