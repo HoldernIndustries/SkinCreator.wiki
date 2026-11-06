@@ -13,6 +13,9 @@ Changes to the Minecraft plugin are listed in the [Plugin Changelog](Changelog-P
 
 ---
 
+## 2026-11-06
+- **Website**: The legal notice (Impressum) now states the VAT identification number.
+
 ## 2026-11-04
 - **Service**: Free trial purchases are now processed reliably: right after checkout you receive your account email and the trial licence is set up. If you tried the trial earlier and received nothing, simply start it again or contact [info@skin-creator.com](mailto:info@skin-creator.com).
 - **Website**: Download links to the plugin's [SpigotMC](https://www.spigotmc.org/resources/skincreator-custom-skins-from-a-web-editor-1-12-2-26-3.140227/) and [CurseForge](https://www.curseforge.com/minecraft/bukkit-plugins/skincreator) pages in the features section and the footer.
