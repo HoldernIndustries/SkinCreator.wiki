@@ -7,7 +7,8 @@ We recommend always running the newest version. Changes to the Dashboard, the sk
 
 | Version | Released | Minecraft / Java | SkinsRestorer | Download |
 |---|---|---|---|---|
-| **1.5.2** | 2026-11-03 | 1.12.2+, Java 8+ | optional | [skincreator-1.5.2.jar](https://cdn.skin-creator.com/plugin/versions/skincreator-1.5.2.jar) |
+| **1.5.3** | 2026-11-06 | 1.12.2+, Java 8+ | optional | [skincreator-1.5.3.jar](https://cdn.skin-creator.com/plugin/versions/skincreator-1.5.3.jar) |
+| 1.5.2 | 2026-11-03 | 1.12.2+, Java 8+ | optional | [skincreator-1.5.2.jar](https://cdn.skin-creator.com/plugin/versions/skincreator-1.5.2.jar) |
 | 1.5.1 | 2026-11-02 | 1.12.2+, Java 8+ | optional | [skincreator-1.5.1.jar](https://cdn.skin-creator.com/plugin/versions/skincreator-1.5.1.jar) |
 | 1.5.0 | 2026-11-02 | 1.12.2+, Java 8+ | optional | [skincreator-1.5.0.jar](https://cdn.skin-creator.com/plugin/versions/skincreator-1.5.0.jar) |
 | 1.4.0 | 2026-11-02 | 1.12.2+, Java 8+ | required | [skincreator-1.4.0.jar](https://cdn.skin-creator.com/plugin/versions/skincreator-1.4.0.jar) |
