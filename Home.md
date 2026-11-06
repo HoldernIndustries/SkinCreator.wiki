@@ -10,7 +10,7 @@ You can try it without your own server on our demo server **mc.skin-creator.com*
 
 # Requirements
 
-- Paper, Spigot or Bukkit, Minecraft **1.12.2 or newer**, Java 8 or newer
+- Paper, Purpur, Spigot or Bukkit, Minecraft **1.12 or newer**, Java 8 or newer
 - In BungeeCord and Velocity networks, install the plugin on every backend server, not on the proxy
 - [SkinsRestorer](https://github.com/SkinsRestorer/SkinsRestorer) is **not** required. If it is installed, SkinCreator uses it.
 - A licence from [skin-creator.com](https://skin-creator.com) (there is a free 14-day trial)
