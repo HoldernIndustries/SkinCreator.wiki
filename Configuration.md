@@ -31,7 +31,7 @@ Debug_Logging: false
 | `Metrics` | Anonymous usage statistics via [bStats](https://bstats.org/plugin/bukkit/SkinCreator). Set to `false` to opt out. |
 | `Debug_Logging` | Detailed log output for troubleshooting. Leave it `false` otherwise. |
 
-The Dashboard tab *Plugin & setup* on your server's page has a button that copies `Server_Id`, `Licence_Id` and `Server_Secret` in the right format.
+You don't have to enter `Server_Id`, `Licence_Id` and `Server_Secret` by hand: create a setup code in the Dashboard (your server → *Plugin & setup*) and run `sc applyconfig <code>` in the console. The plugin writes the three values into this file and connects without a restart. To enter them manually instead, the same tab has a button that copies them in the right format.
 
 ## custom_model.yml
 

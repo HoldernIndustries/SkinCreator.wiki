@@ -14,6 +14,7 @@
 | `skin.command.choose.other` | OP | `/skincreator choose <player>` |
 | `skin.command.reset.other` | OP | `/skincreator reset <player>` |
 | `skin.command.default.other` | OP | `/skincreator default <player>` |
+| `skin.command.applyconfig` | OP | `/skincreator applyconfig <code>` (the console may always) |
 
 To take a command away from players, set its permission to `false` in your permission plugin (e.g. LuckPerms).
 

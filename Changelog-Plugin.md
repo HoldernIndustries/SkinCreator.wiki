@@ -32,7 +32,7 @@ We recommend always running the newest version. Changes to the Dashboard, the sk
 [Download](https://cdn.skin-creator.com/plugin/versions/skincreator-1.5.4.jar)
 
 - **`/sc` works:** `/sc`, `/sc edit`, `/sc choose` and the other subcommands now work exactly like `/skincreator`.
-- **Prepared: setup with one command.** `/sc applyconfig <code>` (in the console: `sc applyconfig <code>`) will connect a server with a one-time setup code from the Dashboard: no copying of IDs and secret, no restart. You can use it as soon as the Dashboard offers setup codes; until then, set up the server as before.
+- **Setup with one command.** `/sc applyconfig <code>` (in the console: `sc applyconfig <code>`) connects a server with a one-time setup code from the Dashboard: no copying of IDs and secret, no restart. Available since the Dashboard offers setup codes (2026-11-08).
 - New permission `skin.command.applyconfig` (default: operators).
 
 ## 1.5.3 (2026-11-06)

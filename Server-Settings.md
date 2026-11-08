@@ -47,7 +47,8 @@ See [Default Skin](Default-Skin).
 ## Plugin & setup
 
 - **Plugin download** and setup steps
-- **Copy config:** copies `Server_Id`, `Licence_Id` and `Server_Secret` for the [config.yml](Configuration)
+- **Create setup code:** shows the command `sc applyconfig <code>` that connects the plugin without copying any values or restarting (plugin 1.5.4 or newer). The code works once and for 30 minutes. Only admins and owners can create codes.
+- **Copy config** (under *Enter manually instead*): copies `Server_Id`, `Licence_Id` and `Server_Secret` for the [config.yml](Configuration)
 - **Connection status:** *Connected* or *Not connected*, updated automatically
 - **Server secret:** *Regenerate* creates a new secret. The old one stops working immediately; enter the new one in the `config.yml` and restart the server.
 

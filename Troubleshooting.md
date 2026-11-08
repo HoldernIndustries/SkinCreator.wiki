@@ -6,7 +6,7 @@ First make sure you use the [newest plugin version](https://cdn.skin-creator.com
 
 The Dashboard shows *Not connected*, and players get "The SkinCreator service is currently unavailable".
 
-- Check `Server_Id`, `Licence_Id` and `Server_Secret` in `plugins/SkinCreator/config.yml`. The easiest way is the *Copy config* button in the Dashboard (your server → *Plugin & setup*). Restart the server afterwards.
+- Create a new setup code in the Dashboard (your server → *Plugin & setup*) and run `sc applyconfig <code>` in the server console. This sets `Server_Id`, `Licence_Id` and `Server_Secret` and connects without a restart. Alternatively, check the three values in `plugins/SkinCreator/config.yml` by hand and restart the server.
 - The plugin logs an error at startup if a value is missing or invalid. Look for `SkinCreator` in the server log.
 - If you lost the Server Secret or aren't sure it is correct, regenerate it in the Dashboard and enter the new one.
 - Plugin versions 1.0.0 and 1.0.1 can't connect anymore. Update the plugin.

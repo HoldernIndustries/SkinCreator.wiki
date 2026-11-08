@@ -13,6 +13,9 @@ Changes to the Minecraft plugin are listed in the [Plugin Changelog](Changelog-P
 
 ---
 
+## 2026-11-08
+- **Dashboard**: Connect a server with one command: *Plugin & setup* → *Create setup code* shows `sc applyconfig <code>`. Run it in the server console and the plugin saves its configuration and connects right away, without copying IDs or the secret and without a restart (plugin 1.5.4 or newer). Right after creating a server, the code is created automatically. A code works once and for 30 minutes. It doesn't change the server secret, so it also works for servers whose secret can no longer be shown. Entering the values by hand is still possible under *Enter manually instead*.
+
 ## 2026-11-06
 - **Website**: Purpur is listed as a supported server software, and Minecraft 1.12 and 1.12.1 as supported versions (tested on real servers).
 - **Website**: The legal notice (Impressum) now states the VAT identification number.

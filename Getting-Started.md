@@ -3,12 +3,11 @@
 1. **Get a licence.** Choose a plan on [skin-creator.com](https://skin-creator.com), or start the free 14-day trial. After the purchase you get an e-mail to set up your [Dashboard](https://dashboard.skin-creator.com) account.
 2. **Create a tenant** in the Dashboard. A tenant is your organization: your licences, servers and team belong to it.
 3. **Activate your licence** under *Licences*.
-4. **Create a server** under *Servers*. Give it a name and select the licence. The Dashboard then shows the **Server Secret**.
-5. **Copy the Server Secret right away.** It is shown only once. If you lose it, generate a new one on the server's page; the old one stops working immediately.
-6. **Install the plugin.** Download the [newest version](https://cdn.skin-creator.com/plugin/skincreator.jar), put the `.jar` into the `plugins` folder of your server and start the server once.
-7. **Configure the plugin.** Enter `Server_Id`, `Licence_Id` and `Server_Secret` in `plugins/SkinCreator/config.yml`. The tab *Plugin & setup* on your server's page has a button to copy all three values. See [Configuration](Configuration).
-8. **Restart the server.** The Dashboard shows *Connected* as soon as the plugin is connected.
-9. **Try it in game:** `/skincreator edit`.
+4. **Create a server** under *Servers*. Give it a name and select the licence. The Dashboard then shows a setup command with a one-time **setup code**.
+5. **Install the plugin.** Download the [newest version](https://cdn.skin-creator.com/plugin/skincreator.jar) (1.5.4 or newer), put the `.jar` into the `plugins` folder of your server and start the server.
+6. **Connect the plugin.** Run the setup command in the server console, e.g. `sc applyconfig <code>` (in game as an operator: `/sc applyconfig <code>`). The plugin saves `Server_Id`, `Licence_Id` and `Server_Secret` in its config and connects right away, no restart needed. The Dashboard shows *Connected*.
+   A setup code works once and for 30 minutes. For a new one, open your server's page → *Plugin & setup* → *Create setup code*. If you prefer to enter the values by hand, see [Configuration](Configuration).
+7. **Try it in game:** `/skincreator edit`.
 
 Optional next steps:
 - Choose the skin packs and the skin limit per player: [Server Settings](Server-Settings)
