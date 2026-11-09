@@ -13,6 +13,11 @@ Changes to the Minecraft plugin are listed in the [Plugin Changelog](Changelog-P
 
 ---
 
+## 2026-11-09
+- **Dashboard**: Limits for invitations: a tenant can send up to 10 invitations within 24 hours (accepted invitations don't count) and have up to 20 open invitations at the same time. The same e-mail address receives at most one invitation within 24 hours, also after a revoked invitation.
+- **Dashboard**: A tenant can be renamed once within 24 hours. New tenant names can no longer contain dots; existing names stay as they are.
+- **Service**: Security improvements for payments, server connections and dependencies.
+
 ## 2026-11-08
 - **Dashboard**: Connect a server with one command: *Plugin & setup* → *Create setup code* shows `sc applyconfig <code>`. Run it in the server console and the plugin saves its configuration and connects right away, without copying IDs or the secret and without a restart (plugin 1.5.4 or newer). Right after creating a server, the code is created automatically. A code works once and for 30 minutes. It doesn't change the server secret, so it also works for servers whose secret can no longer be shown. Entering the values by hand is still possible under *Enter manually instead*.
 

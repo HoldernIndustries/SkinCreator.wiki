@@ -6,7 +6,7 @@ A tenant is your organization in the [Dashboard](https://dashboard.skin-creator.
 
 ## Team
 
-Invite more admins by e-mail under *Tenant* → *Team*. The invited person accepts the invitation in their Dashboard and joins as a member. Pending invitations can be revoked.
+Invite more admins by e-mail under *Tenant* → *Team*. The invited person accepts the invitation in their Dashboard and joins as a member. Pending invitations can be revoked. A tenant can send up to 10 invitations within 24 hours (accepted ones don't count) and have up to 20 open invitations; the same address receives at most one invitation within 24 hours.
 
 | Role | Can |
 |---|---|
