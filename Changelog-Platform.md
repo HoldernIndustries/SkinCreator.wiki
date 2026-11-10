@@ -13,6 +13,14 @@ Changes to the Minecraft plugin are listed in the [Plugin Changelog](Changelog-P
 
 ---
 
+## 2026-11-10
+- **Dashboard**: Enabling two-factor authentication now also asks for your current password.
+- **Dashboard**: Changing a server secret also invalidates open setup codes of that server.
+- **Editor**: The editor shows the player name your own server reported for the player.
+- **Website**: After a cancellation via the cancellation form, we check it and then send you the confirmation by e-mail. The page shown right after submitting still confirms the date and time of receipt.
+- **Service**: Failed login attempts by others no longer lock you out when you sign in from a network you recently used.
+- **Service**: Security improvements for accounts, e-mail confirmation, server connections and rate limits.
+
 ## 2026-11-09
 - **Dashboard**: Limits for invitations: a tenant can send up to 10 invitations within 24 hours (accepted invitations don't count) and have up to 20 open invitations at the same time. The same e-mail address receives at most one invitation within 24 hours, also after a revoked invitation.
 - **Dashboard**: A tenant can be renamed once within 24 hours. New tenant names can no longer contain dots; existing names stay as they are.
